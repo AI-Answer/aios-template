@@ -1,0 +1,16 @@
+{
+  "collection": "ms_aios_template_0637883b",
+  "failed_files": [],
+  "last_completed_at": "2026-07-29T13:01:24.158101Z",
+  "last_error": "RuntimeError: Failed to open the local Milvus Lite database. If this database was created with an older Milvus Lite release, it may not be compatible with Milvus Lite 3.x. Move the existing .db file aside, then rebuild the index from your source markdown files with 'memsearch index'. Alternatively, use Milvus Server via Docker or Zilliz Cloud.",
+  "last_failed_at": "2026-07-29T13:01:24.158101Z",
+  "last_started_at": "2026-07-29T13:01:20.767944Z",
+  "milvus_uri": "/Users/danizal/.cache/memsearch/milvus.db",
+  "operation": "index",
+  "paths": [
+    "/Users/danizal/Downloads/aios-template/.memsearch/memory"
+  ],
+  "schema_version": 1,
+  "status": "error",
+  "updated_at": "2026-07-29T13:01:24.158101Z"
+}
