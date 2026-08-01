@@ -13,6 +13,7 @@ The person in the seat is [FOUNDER NAME] unless a `.seat` file says otherwise (t
 - **Every session starts with `/prime`.** It pulls the latest, catches up anything a previous session left unfinished, loads the brain, and reports where things stand.
 - **Every session ends with `/log`.** It records the session's work in the ledger, checks whether any context doc drifted, and saves + backs everything up.
 - **Long session?** `/handoff` packages the thread and hands you the exact text to start fresh with.
+- **Every morning at 07:00 UTC, `/brief` runs on its own.** A scheduled routine fires it in a fresh session and pushes the result to the phone. If a session ever starts with a request for a daily brief across the business tools, that's this routine firing: run `/brief`, don't rebuild it.
 
 If a session ends without /log, nothing is lost: the next /prime notices and catches up.
 
@@ -47,6 +48,7 @@ plans/       build plans from /create-plan
 - Scraping social platforms and marketplaces the other tools can't reach (Instagram, TikTok, LinkedIn): ask for **Apify**; the skill sets itself up on first use.
 - Video and YouTube content: **Supadata**. Big multi-platform questions: **deep-research**.
 - Doing anything in a business tool (email, calendar, CRM, payments, Slack, Notion, Sheets): **Composio**. Search, execute, link. One account reaches around a thousand tools.
+- The daily read across Stripe, Gmail, Slack, calendar, bookings and CI: **/brief**. Reads only, never replies or pays, and skips any tool that isn't connected instead of guessing. Yesterday's briefs are in `outputs/brief/`.
 - Writing up something you built, or retiring a doc: **/document**. It files the doc and updates `docs/_index.md` so later sessions can find it.
 - Connecting a business tool Composio doesn't have (a niche or regional platform, an internal API, a bespoke system): **/new-capability**. Search Composio first.
 
