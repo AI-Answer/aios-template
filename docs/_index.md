@@ -12,7 +12,7 @@
 
 | When you're working on... | Doc | What it covers |
 |---|---|---|
-| *(nothing built yet)* | | |
+| The morning brief, its schedule, or adding a source to it | `daily-brief.md` | The `/brief` command, the 07:00 UTC trigger, where briefs are filed, which sources are live and what each missing one needs |
 
 ## Integrations
 

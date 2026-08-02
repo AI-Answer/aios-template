@@ -13,6 +13,7 @@ The person in the seat is [FOUNDER NAME] unless a `.seat` file says otherwise (t
 - **Every session starts with `/prime`.** It pulls the latest, catches up anything a previous session left unfinished, loads the brain, and reports where things stand.
 - **Every session ends with `/log`.** It records the session's work in the ledger, checks whether any context doc drifted, and saves + backs everything up.
 - **Long session?** `/handoff` packages the thread and hands you the exact text to start fresh with.
+- **Every morning at 07:00 UTC, `/brief` runs on its own.** It reads every connected source (Gmail, Calendar, Slack, Stripe, Bookedin), writes the day's brief to `outputs/briefs/`, and pushes a notification when something needs you. Type `/brief` any time to run it early. The schedule lives in the `morning_routine` trigger; change its cron rather than adding a second one.
 
 If a session ends without /log, nothing is lost: the next /prime notices and catches up.
 
