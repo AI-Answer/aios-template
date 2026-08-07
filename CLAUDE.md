@@ -49,6 +49,7 @@ plans/       build plans from /create-plan
 - Doing anything in a business tool (email, calendar, CRM, payments, Slack, Notion, Sheets): **Composio**. Search, execute, link. One account reaches around a thousand tools.
 - Writing up something you built, or retiring a doc: **/document**. It files the doc and updates `docs/_index.md` so later sessions can find it.
 - Connecting a business tool Composio doesn't have (a niche or regional platform, an internal API, a bespoke system): **/new-capability**. Search Composio first.
+- Wanting to know what happened across the business overnight: **/brief**. Pulls Gmail, Slack, Stripe, calendar and anything else listed in `reference/brief-sources.md`, drops the noise, files the result in `outputs/briefs/`. Runs itself every weekday morning on the `morning_routine` schedule and sends the brief as a phone notification. Change what it watches by editing `reference/brief-sources.md`, not the command.
 
 ## Building things
 
