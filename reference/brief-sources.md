@@ -44,6 +44,8 @@ Dropped silently, never mentioned:
 
 ## Delivery
 
-Weekday mornings at 07:00 UTC, via the `morning_routine` schedule. Lands as a phone notification carrying the whole brief, and gets filed at `outputs/briefs/YYYY-MM-DD.md`.
+Every morning at 07:00 UTC, via the `daily_brief` schedule (`trig_01Cougr9wby4etSPzFTU7zCK`). Lands as a phone notification and an email carrying the whole brief, and gets filed at `outputs/briefs/YYYY-MM-DD.md`.
+
+The older `morning_routine` schedule is switched off. It fired at the same hour with the original request as its prompt, so every morning it would have rebuilt this instead of running it. Turn it back on any time if you want the old behaviour back.
 
 Quiet morning means no notification. The file still gets written.
